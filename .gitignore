@@ -1,0 +1,5 @@
+build/
+app/.build/
+*.bak*
+*.log
+.DS_Store
